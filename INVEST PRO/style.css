@@ -1,0 +1,302 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #3a3838, #3d3c3c);
+    min-height: 100vh;
+    text-align: center;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    padding: 60px 20px;
+    color: white;
+}
+
+header h1 {
+    font-size: 45px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 20px;
+    margin-top: 10px;
+    opacity: 0.9;
+}
+
+/* TITRES */
+h1 {
+    margin: 40px 0;
+    font-size: 32px;
+    color: white;
+}
+
+/* CONTAINER */
+.container {
+    padding: 20px;
+}
+
+/* CARD PREMIUM */
+.card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    margin: 30px auto;
+    padding: 50px 30px;
+    width: 90%;
+    max-width: 500px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    transition: 0.4s ease;
+    animation: fadeIn 0.8s ease forwards;
+}
+
+/* HOVER EFFECT */
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* TEXT */
+.card h2, .card h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #b30000;
+}
+
+.card p {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+/* BOUTON PREMIUM */
+.btn, button {
+    display: block;
+    width: 100%;
+    padding: 22px;
+    font-size: 22px;
+    font-weight: bold;
+    background: linear-gradient(135deg, #ff1a1a, #b30000);
+    color: white;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* HOVER */
+.btn:hover, button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 34px;
+    }
+
+    .card {
+        padding: 40px 20px;
+    }
+
+    .btn, button {
+        font-size: 20px;
+        padding: 18px;
+    }
+}
+/* LOGO PAIEMENT */
+.logo {
+    width: 120px;
+    margin-bottom: 20px;
+}
+section {
+    padding: 60px 20px;
+}
+
+.hero {
+    color: white;
+}
+
+.hero h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.why h2,
+.testimonials h2,
+.cta h2 {
+    color: white;
+    margin-bottom: 40px;
+}
+
+footer {
+    background: #900000;
+    color: white;
+    padding: 20px;
+    margin-top: 40px;
+}
+/* TESTIMONIALS PREMIUM */
+.testimonial-card {
+    text-align: center;
+}
+
+.student-photo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 4px solid #b30000;
+}
+
+.stars {
+    color: gold;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+/* BADGES */
+.badges {
+    margin-bottom: 30px;
+}
+
+.certified {
+    background: gold;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.flag {
+    background: white;
+    padding: 10px 15px;
+    border-radius: 20px;
+    margin: 5px;
+    display: inline-block;
+}
+
+/* COMPTEUR */
+.counter h3 {
+    font-size: 28px;
+    color: white;
+    margin-bottom: 40px;
+}
+
+/* SLIDER */
+.slider {
+    position: relative;
+    max-width: 500px;
+    margin: auto;
+}
+
+.slide {
+    display: none;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.slide.active {
+    display: block;
+    animation: fadeIn 0.8s ease;
+}
+/* WHATSAPP FLOAT */
+.whatsapp-btn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #25D366;
+    color: white;
+    font-size: 28px;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    animation: pulse 1.5s infinite;
+    z-index: 1000;
+}
+
+/* ANIMATION PULSATION */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(37,211,102,0.7);
+    }
+    70% {
+        transform: scale(1.1);
+        box-shadow: 0 0 0 15px rgba(37,211,102,0);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+.whatsapp-icon {
+    width: 35px;
+    height: 35px;
+}
+.input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 2px solid #b30000;
+    font-size: 16px;
+}
+/* ===== MESSAGE IMPORTANT ===== */
+
+.important-box {
+    margin-top: 30px;
+    padding: 25px;
+    background: linear-gradient(135deg, #fff5f5, #ffe5e5);
+    border-left: 6px solid red;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(255, 0, 0, 0.1);
+}
+
+.important-box h3 {
+    color: red;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.important-box ul {
+    padding-left: 20px;
+}
+
+.important-box li {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #333;
+}
